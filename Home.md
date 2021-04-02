@@ -7,6 +7,8 @@
 ### 3. Payal Singh
 ### 4. Vijayalaxmi Patil
 
+- CSU Website Tutorial Hosting - http://csweb01.csueastbay.edu/~rg8643/googleiot/index.html
+
 - [Introduction to Google Cloud IoT](https://github.com/WebSystemProject/GoogleIoT/wiki#introduction-to-google-cloud-iot)
 - [What is Google IOT cloud](https://github.com/WebSystemProject/GoogleIoT/wiki#1-what-is-google-iot-cloud)
 - [Benefits Of Google Cloud for IoT devices](https://github.com/WebSystemProject/GoogleIoT/wiki#2-benefits-of-google-cloud-for-iot-devices)
