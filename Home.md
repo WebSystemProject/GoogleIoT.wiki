@@ -8,6 +8,7 @@
 ### 4. Vijayalaxmi Patil
 
 - CSU Website Tutorial Hosting - http://csweb01.csueastbay.edu/~rg8643/googleiot/index.html
+- YouTube video - https://www.youtube.com/watch?v=AiR-UIOOgiQ
 
 - [Introduction to Google Cloud IoT](https://github.com/WebSystemProject/GoogleIoT/wiki#introduction-to-google-cloud-iot)
 - [What is Google IOT cloud](https://github.com/WebSystemProject/GoogleIoT/wiki#1-what-is-google-iot-cloud)
